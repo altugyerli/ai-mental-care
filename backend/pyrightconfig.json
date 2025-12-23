@@ -1,0 +1,13 @@
+{
+  "include": ["app"],
+  "exclude": ["venv", "__pycache__", ".pytest_cache"],
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic"
+}
+
+
+
+
+

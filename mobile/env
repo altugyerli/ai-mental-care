@@ -1,0 +1,21 @@
+# API Configuration
+BASE_URL=http://localhost:8000
+API_BASE_URL=http://localhost:8000/api/v1
+
+# App Configuration
+APP_NAME=AI Mental Care
+APP_VERSION=1.0.0
+DEBUG=true
+
+# Local Storage Keys
+AUTH_TOKEN_KEY=auth_token
+USER_DATA_KEY=user_data
+THEME_KEY=theme_preference
+
+# UI Configuration
+PRIMARY_COLOR=#4A90E2
+SECONDARY_COLOR=#7ED321
+ACCENT_COLOR=#F5A623
+
+# Animation Durations
+ANIMATION_DURATION=300
