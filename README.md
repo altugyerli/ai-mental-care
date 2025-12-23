@@ -77,8 +77,8 @@ mobile/                 # Flutter mobile app (planned)
    DATABASE_URL=postgresql://user:password@host:port/database
 
    # AI Services
-   OPENROUTER_API_KEY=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
-   OPENROUTER_MODEL=openai/microsoft/wizardlm-2-8x22b
+   OPENROUTER_API_KEY=your_openrouter_api_key
+   OPENROUTER_MODEL=google/gemini-2.5-flash-lite
 
    # JWT
    SECRET_KEY=your-super-secret-key-change-this
